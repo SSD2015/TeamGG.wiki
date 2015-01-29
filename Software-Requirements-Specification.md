@@ -1,10 +1,10 @@
 for eXceed Vote!!
 
-Prepared by [[Team GG|teamgg]]
+Prepared by [[Team GG|Team GG]]
 
 ## Table of Contents
 
-1. [[Introduction|srs/intro]]
+1. [[Introduction|SRS Introduction]]
   1. Purpose
   2. Project scope
 2. [[Overall Description|srs/overall]]

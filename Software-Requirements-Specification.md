@@ -4,9 +4,6 @@ Prepared by [[Team GG|Team GG]]
 
 ## Table of Contents
 
-* Appendix A: [[Glossary|SRS Glossary]]
-* Appendix B: [[Analysis Models|SRS Analysis Models]]
-
 1. [[Introduction|SRS Introduction]]
   1. Purpose
   2. Project scope

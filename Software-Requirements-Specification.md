@@ -1,5 +1,3 @@
-# Software Requirements Specification
-
 for eXceed Vote!!
 
 Prepared by [[Team GG|teamgg]]

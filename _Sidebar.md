@@ -5,13 +5,13 @@
 
 ## [[SRS|Software Requirements Specification]]
 
-1. [[Introduction|srs/intro]]
-2. [[Overall Description|srs/overall]]
-3. [[System Features|srs/feature]]
-4. [[External Interface Requirements|srs/external]]
-5. [[Other Nonfunctional Requirements|srs/nonfunc]]
-6. [[Other Requirements|srs/other]]
-7. [[Acceptance Criteria|srs/acceptance]]
+1. [[Introduction|SRS Introduction]]
+2. [[Overall Description|SRS Overall Description]]
+3. [[System Features|SRS System Feature]]
+4. [[External Interface Requirements|SRS External Interface Requirements]]
+5. [[Other Nonfunctional Requirements|SRS Other Nonfunctional Requirements]]
+6. [[Other Requirements|SRS Other Requirements]]
+7. [[Acceptance Criteria|SRS Acceptance Criteria]]
 
-* Appendix A: [[Glossary|srs/glossary]]
-* Appendix B: [[Analysis Models|srs/models]]
+* Appendix A: [[Glossary|SRS Glossary]]
+* Appendix B: [[Analysis Models|SRS Analysis Models]]

@@ -1,0 +1,35 @@
+## User Interface
+
+TODO: Make images
+
+### Voter application
+
+- List of groups
+- Group info
+- Place votes form
+
+### Group application
+
+- Enter group data
+
+### Backoffice
+
+- Customization
+- Add group
+- View vote results
+- Authentication for visitors
+
+## Software Interface
+
+The communication between the mobile application and the backend will use JSON as serialization format.
+
+## Communication Interface
+
+The visitor authentication protocol is follows:
+
+1. Visitor open application
+2. Application requests a token from the server. A token has an ID and a 5 digits number. They're both unique and the number is visible to the user.
+3. Administrator enter the number into the backoffice and enter the visitor's information
+4. Application polls the server using the ID and if the ID has been added to the server it logs the user in.
+
+Other voters authentication flow is similar to [OAuth2's Resource Owner Password Credentials Grant](http://tools.ietf.org/html/rfc6749#section-4.3)

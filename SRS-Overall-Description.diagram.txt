@@ -1,0 +1,20 @@
+This document is intended to be read by plantuml.
+
+Product Perspective
+
+@startuml
+package Server {
+	[API] - Database
+	[Backoffice] - Database
+}
+
+database "Database" {
+}
+
+[MobileApp] - [API]
+@enduml
+
+Product Feature
+
+@startuml
+@enduml

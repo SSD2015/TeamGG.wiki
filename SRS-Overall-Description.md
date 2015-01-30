@@ -24,7 +24,7 @@ There are four group of users who use this application. A user could belongs to 
 
 ## Operating Environment
 
-Exceed Camp is held on a remote location (could be other than Kasetsart University, Bangkhen). The site should have internet connection but could be unreliable.
+Exceed Camp is held on a remote location (could be other than Kasetsart University, Bangkhen Campus). The site should have internet connection but could be unreliable.
 
 Students must also enter their details into a wiki on the Exceed website. This application might be able to replace the wiki.
 

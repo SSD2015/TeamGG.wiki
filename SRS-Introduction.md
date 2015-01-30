@@ -9,3 +9,4 @@ The software can be used to collect voting results from Exceed Camp participants
 ## References
 
 * [Exceed Camp website](http://exceed.cpe.ku.ac.th/) -- currently down
+* [OAuth2](http://tools.ietf.org/html/rfc6749)

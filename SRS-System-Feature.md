@@ -28,7 +28,17 @@ Voter open application after system administrator has closed voting. They will s
 
 Voter open application and select a group from the list of group. The group information shows and user can opt to install that product. If that product is not supported on their device (for example, if they use an iPhone and the product is an Android application, or if their phone runs an ancient version of Android) there should be a visual indicator telling them that installation is not supported on their device and the reason why.
 
-## UC8: Authentication
+## UC8: Authentication by KU student/staff
+
+Voter who has a KU account opens the application and verify their KU account. Application checks with the KU system and logs the user in with access permissions set according to their status in KU. The application should greets the voter by his name.
+
+## UC9: Authentication by non-KU student
+
+Voter who are student but aren't KU student opens the application and choose voting for non-KU student. Voter enter the login details given by the system administrator. Application logs them in.
+
+## UC10: Authentication by guest
+
+Guest opens the application. Application present a number. Guest tells the number to the system administrator. The system administrator links the number and the guest's name and organization. Guest select the number and the application logs them in. The application should greets them by their name.
 
 # Group
 
@@ -38,3 +48,24 @@ Group member receive login information from the system administrator. He use tha
 
 # Backoffice
 
+Assume that the administrator is authenticated
+
+## UC1: Configuration
+
+Administrator choose setup. System present a list of configurable parameters. Administrator make some adjustments and indicate the system to save.
+
+## UC2: Add project
+
+Administrator choose project list. System presents a list of projects. Administrator choose add project and enter the project name, the account of the project members. Administrator then tell the group to enter the website and enter their information. (See Group UC1)
+
+## UC3: Edit project
+
+Administrator choose project list. System presents a list of projects. Administrator choose one and the system present similar form to group's editing form but it also can add/remove project members. Administrator make changes and indicate system to save.
+
+## UC4: Viewing vote result
+
+Administrator choose voting result. System presents a list of projects and their voting score. Projects with highest voting score in each categories will be shown at the top.
+
+## UC5: Close voting
+
+Administrator choose setup. System present a list of configurable parameters. Administrator unset voting allowed and save.

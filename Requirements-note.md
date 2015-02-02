@@ -31,7 +31,5 @@ Note: this is unstructured, unsorted, raw note from the requirements workshop
 - the server can be located locally or remotely but the internet might not be reliable
 - the apps should look nice and generic enough to reusable
 - the app data should be stored for the next year
-- download game
-- group can be seperated to apps and game (should be configurable?)
 
 ![Design draft](http://i.imgur.com/0E6VqSF.jpg)

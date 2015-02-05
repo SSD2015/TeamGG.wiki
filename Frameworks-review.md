@@ -22,7 +22,7 @@ The scoring is:
 * Suitability - Is it suitable for the job? Frameworks that does not contain all components (such as database connector) must be reviewed together with external libraries that does that job
 * Project health - When is the last release and commit?
 * Security - How they handle security cases. Do thay have a security bounty? responsible disclosure policy? How many CVE are discovered last year and how they're handled?
-* Community - when working with that framework, does StackOverflow has the questions you needed to finish your work?
+* Documentation - when working with that framework, does the documentation and StackOverflow has the answers you needed to finish your work?
 * Modules - Do they have a module repository or a list of it? What are the modules that could reduce our work?
 * Concise - More code is more bugs. Our code should be concise yet clear and let the framework do the hard work.
 
@@ -40,7 +40,7 @@ To review, we will create a calculator that does addition of two numbers given o
 * Suitability - 
 * Project health - 
 * Security - 
-* Community - 
+* Documentation - 
 * Modules - 
 * Concise - 
 * Overall - 
@@ -57,7 +57,7 @@ To review, we will create a calculator that does addition of two numbers given o
 * Suitability - 
 * Project health - 
 * Security - 
-* Community - 
+* Documentation - 
 * Modules - 
 * Concise - 
 * Overall - 
@@ -74,18 +74,18 @@ To review, we will create a calculator that does addition of two numbers given o
 * Suitability - 
 * Project health - 
 * Security - 
-* Community - 
+* Documentation - 
 * Modules - 
 * Concise - 
 * Overall - 
 
 ## Summary
 
-Name | Ease | Coupling | B&W | Suitability | Health | Security | Community | Modules | Concise | Overall
------|------|----------|-----|-------------|--------|----------|-----------|---------|---------|---------
-Spark|      |          |     |             |        |          |           |         |         | 
-Play |      |          |     |             |        |          |           |         |         | 
-GWT  |      |          |     |             |        |          |           |         |         | 
+Name | Ease | Coupling | B&W | Suitability | Health | Security | Docs | Modules | Concise | Overall
+-----|------|----------|-----|-------------|--------|----------|------|---------|---------|---------
+Spark|      |          |     |             |        |          |      |         |         | 
+Play |      |          |     |             |        |          |      |         |         | 
+GWT  |      |          |     |             |        |          |      |         |         | 
 
 **Important notes:**
 

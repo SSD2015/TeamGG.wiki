@@ -21,7 +21,7 @@ The scoring is:
 * Bells and whistles - Do they have any prebuilt component that could be useful, for example [a built in CRUD admin](https://docs.djangoproject.com/en/1.7/ref/contrib/admin/)?
 * Suitability - Is it suitable for the job? Frameworks that does not contain all components (such as database connector) must be reviewed together with external libraries that does that job
 * Project health - When is the last release and commit?
-* Security - How they handle security cases. Do thay have a security bounty? responsible disclosure policy? How many CVE are discovered last year and how they're handled?
+* Security - Do they have security features (escaping HTML, XSRF protection, etc.)? How they handle security cases. Do thay have a security bounty? responsible disclosure policy? How many CVE are discovered last year and how they're handled?
 * Documentation - when working with that framework, does the documentation and StackOverflow has the answers you needed to finish your work?
 * Modules - Do they have a module repository or a list of it? What are the modules that could reduce our work?
 * Concise - More code is more bugs. Our code should be concise yet clear and let the framework do the hard work.
@@ -66,18 +66,31 @@ To review, we will create a calculator that does addition of two numbers given o
 
 *This section is written by @awkwin*
 
-[Homepage](http://www.gwtproject.org)
+- [Homepage](http://www.gwtproject.org)
+- [Calculator](https://whskucalc.appspot.com) [Source](https://github.com/whsatku/gwtcalculator)
 
-* Ease of learning - 
-* Coupling - 
-* Bells and whistles - 
-* Suitability - 
-* Project health - 
-* Security - 
-* Documentation - 
-* Modules - 
-* Concise - 
-* Overall - 
+GWT seems not to be a full stack web framework. Its main task is to aid development of client side application and it doesn't do much on the server side. The documentation even recommends that Javabean is used on the server side.
+
+The documentation for GWT seems to be lacking. Its website doesn't contain every information I need. I need to dive into the Javadocs which is hard to navigate but seems to be well written. StackOverflow has everything else I need.
+
+On the plus side client side development is extremely easy. I don't need to write a single line of HTML (the Eclipse plugin can generate boilerplate page automatically) and the application is fully resides on the client side resulting in responsive application.
+
+For the purpose of creating this review, I have chosen [Jersey](https://jersey.java.net) to be the server side component with [RestyGWT](https://resty-gwt.github.io/) to connect GWT with Jersey. It seems that configuring Jersey to work is quite hard and StackOverflow doesn't have answers to my question (some answer are same as in the docs, some outdated) and it took me over 4 hours to find a *single* XML tag that solved my problem and it is not present in the example code. RestyGWT on the other hands seems simple to use with some rough edges.
+
+Installing my apps on App Engine is really simple. One click "deploy to app engine" and it works. I only need to fix the project Java compatibility to Java 7.
+
+* Ease of learning - 7/10
+* Coupling - 0/10
+* Bells and whistles - 5/10
+* Suitability - 4/10
+* Project health - 10/10
+* Security - 10/10
+* Documentation - 4/10
+* Modules - 8/10
+* Concise - 7/10
+* Overall - 5/10
+
+**Verdict:** Could be good for writing backoffice, but the API should be done with other framework.
 
 ## Summary
 
@@ -85,16 +98,10 @@ Name | Ease | Coupling | B&W | Suitability | Health
 -----|------|----------|-----|-------------|--------
 Spark|      |          |     |             | 
 Play |      |          |     |             | 
-GWT  |      |          |     |             | 
+GWT  | 7/10 | 0/10     | 5/10| 4/10        | 10/10
 
 Name | Security | Docs | Modules | Concise | Overall
 -----|----------|------|---------|---------|---------
 Spark|          |      |         |         | 
 Play |          |      |         |         | 
-GWT  |          |      |         |         | 
-
-**Important notes:**
-
-- **Spark**:
-- **Play**:
-- **GWT**:
+GWT  | 10/10    | 4/10 | 8/10    | 7/10    | 5/10

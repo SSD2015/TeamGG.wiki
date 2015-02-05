@@ -16,14 +16,21 @@ If the user change their vote in the "best" type of voting, a dialog will show t
 
 ### Group application
 
-- Enter group data
+Any member of the group may enter this page to edit their information.
+
+![Group backoffice](ui/groupbackoffice.png)
 
 ### Backoffice
 
-- Customization
-- Add group
-- View vote results
-- Authentication for visitors
+![Admin menu](ui/adminmenu.png)
+
+![Admin configuration](ui/config.png)
+
+![Admin group configuration](ui/groupconfig.png)
+
+If a group is selected an interface similar to group's backoffice page is shown but member of the group can be edited
+
+![Admin voting result](ui/voteresult.png)
 
 ## Software Interface
 

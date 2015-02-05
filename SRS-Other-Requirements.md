@@ -1,1 +1,3 @@
-No hard requirements at this time
+## Implementation requirement
+
+- IR1: The server side must be written in Java

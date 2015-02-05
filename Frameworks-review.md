@@ -32,42 +32,36 @@ To review, we will create a calculator that does addition of two numbers given o
 
 *This section is written by @winvaris*
 
-[Homepage](http://sparkjava.com/)
+* [Homepage](http://sparkjava.com/)
 
-* Ease of learning - 
-* Coupling - 
-* Bells and whistles - 
-* Suitability - 
-* Project health - 
-* Security - 
-* Documentation - 
-* Modules - 
-* Concise - 
-* Overall - 
+Ease | Coupling | B&W | Suitability | Health 
+-----|----------|-----|-------------|--------
+     |          |     |             | 
+
+Security | Docs | Modules | Concise | Overall
+---------|------|---------|---------|---------
+         |      |         |         | 
 
 ## Play Framework
 
 *This section is written by @tandooky*
 
-[Homepage](https://www.playframework.com/)
+* [Homepage](https://www.playframework.com/)
 
-* Ease of learning - 
-* Coupling - 
-* Bells and whistles - 
-* Suitability - 
-* Project health - 
-* Security - 
-* Documentation - 
-* Modules - 
-* Concise - 
-* Overall - 
+Ease | Coupling | B&W | Suitability | Health 
+-----|----------|-----|-------------|--------
+     |          |     |             | 
+
+Security | Docs | Modules | Concise | Overall
+---------|------|---------|---------|---------
+         |      |         |         | 
 
 ## Google Web Toolkit
 
 *This section is written by @awkwin*
 
-- [Homepage](http://www.gwtproject.org)
-- [Calculator](https://whskucalc.appspot.com) [Source](https://github.com/whsatku/gwtcalculator)
+* [Homepage](http://www.gwtproject.org)
+* [Calculator](https://whskucalc.appspot.com) [Source](https://github.com/whsatku/gwtcalculator)
 
 GWT seems not to be a full stack web framework. Its main task is to aid development of client side application and it doesn't do much on the server side. The documentation even recommends that Javabean is used on the server side.
 
@@ -79,16 +73,13 @@ For the purpose of creating this review, I have chosen [Jersey](https://jersey.j
 
 Installing my apps on App Engine is really simple. One click "deploy to app engine" and it works. I only need to fix the project Java compatibility to Java 7.
 
-* Ease of learning - 7/10
-* Coupling - 0/10
-* Bells and whistles - 5/10
-* Suitability - 4/10
-* Project health - 10/10
-* Security - 10/10
-* Documentation - 4/10
-* Modules - 8/10
-* Concise - 7/10
-* Overall - 5/10
+Ease | Coupling | B&W | Suitability | Health 
+-----|----------|-----|-------------|--------
+7/10 | 0/10     | 5/10| 4/10        | 10/10
+
+Security | Docs | Modules | Concise | Overall
+---------|------|---------|---------|---------
+10/10    | 4/10 | 8/10    | 7/10    | 5/10
 
 **Verdict:** Could be good for writing backoffice, but the API should be done with other framework.
 

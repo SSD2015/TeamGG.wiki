@@ -1,12 +1,18 @@
 ## User Interface
 
-TODO: Make images
-
 ### Voter application
 
-- List of groups
-- Group info
-- Place votes form
+When opening the application a list of groups is presented.
+
+![Home page](ui/home.png)
+
+User tap on a group. Their project information is displayed along with voting form.
+
+![Group page](ui/group.png)
+
+If the user change their vote in the "best" type of voting, a dialog will show to confirm their change and tell them their previous choice.
+
+![Best voting change](ui/change.png)
 
 ### Group application
 

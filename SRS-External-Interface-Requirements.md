@@ -24,7 +24,7 @@ Any member of the group may enter this page to edit their information.
 
 ![Admin menu](ui/adminmenu.png)
 
-![Admin configuration](ui/config.png)
+![Admin configuration](ui/adminconfig.png)
 
 ![Admin group configuration](ui/groupconfig.png)
 

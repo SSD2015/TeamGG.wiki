@@ -81,11 +81,17 @@ To review, we will create a calculator that does addition of two numbers given o
 
 ## Summary
 
-Name | Ease | Coupling | B&W | Suitability | Health | Security | Docs | Modules | Concise | Overall
------|------|----------|-----|-------------|--------|----------|------|---------|---------|---------
-Spark|      |          |     |             |        |          |      |         |         | 
-Play |      |          |     |             |        |          |      |         |         | 
-GWT  |      |          |     |             |        |          |      |         |         | 
+Name | Ease | Coupling | B&W | Suitability | Health 
+-----|------|----------|-----|-------------|--------
+Spark|      |          |     |             | 
+Play |      |          |     |             | 
+GWT  |      |          |     |             | 
+
+Name | Security | Docs | Modules | Concise | Overall
+-----|----------|------|---------|---------|---------
+Spark|          |      |         |         | 
+Play |          |      |         |         | 
+GWT  |          |      |         |         | 
 
 **Important notes:**
 

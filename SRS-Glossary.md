@@ -25,8 +25,8 @@ A group always has a staff member (called group staff) assigned whose duty is to
 ### Visitor
 Visitor are people who are invited by the instructor to be a voter or spectator in Exceed Camp. Visitor may have voting rights but cannot see the voting result before it is officially announced.
 
-### Vote
-Exceed Camps in the past ask students to vote for the best project in each categories by picking the ones they like most. As this format could be changed it is not discussed in details.
+### Voting
+Exceed Camps in the past ask students to vote for the best project in each categories by picking a group they liked the most.
 
 ### Backend
 A part of the application that handles all logic and communicates with the mobile application

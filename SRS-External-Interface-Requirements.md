@@ -2,7 +2,7 @@
 
 ### Voter application
 
-When opening the application a list of groups is presented.
+When opening the application, a list of groups is presented.
 
 ![Home page](ui/home.png)
 
@@ -40,9 +40,9 @@ The communication between the mobile application and the backend will use JSON a
 
 The visitor authentication protocol is follows:
 
-1. Visitor open application
+1. Visitor opens application
 2. Application requests a token from the server. A token has an ID and a 5 digits number. They're both unique and the number is visible to the user.
-3. Administrator enter the number into the backoffice and enter the visitor's information
+3. Administrator enters the number into the backoffice and enter the visitor's information
 4. Application polls the server using the ID and if the ID has been added to the server it logs the user in.
 
-Other voters authentication flow is similar to [OAuth2's Resource Owner Password Credentials Grant](http://tools.ietf.org/html/rfc6749#section-4.3)
+Voters authenticating using username/password use [OAuth2's Resource Owner Password Credentials Grant](http://tools.ietf.org/html/rfc6749#section-4.3) flow

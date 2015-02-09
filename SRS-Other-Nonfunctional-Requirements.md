@@ -16,7 +16,7 @@
 ## Security Requirements
 
 1. SE1: All voters must be authenticated
-2. SE2: Voters are seperated to group of instructors, students and visitor
+2. SE2: Voters are separated to group of instructors, students and visitor
 3. SE3: Non-KU student who belongs to the student group (not visitor) must be able to use this application
 4. SE4: The voting result must only be visible to the system administrator
 5. SE5: The system administrator could allow/disallow self voting for the students group

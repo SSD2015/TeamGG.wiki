@@ -21,7 +21,7 @@ The scoring is:
 * Bells and whistles - Do they have any prebuilt component that could be useful, for example [a built in CRUD admin](https://docs.djangoproject.com/en/1.7/ref/contrib/admin/)?
 * Suitability - Is it suitable for the job? Frameworks that does not contain all components (such as database connector) must be reviewed together with external libraries that does that job
 * Project health - When is the last release and commit?
-* Security - Do they have security features (escaping HTML, XSRF protection, etc.)? How they handle security cases. Do thay have a security bounty? responsible disclosure policy? How many CVE are discovered last year and how they're handled?
+* Security - Do they have security features (escaping HTML, XSRF protection, etc.)? How they handle security cases. Do they have a security bounty? Responsible disclosure policy? How many CVE are discovered last year and how they're handled?
 * Documentation - when working with that framework, does the documentation and StackOverflow has the answers you needed to finish your work?
 * Modules - Do they have a module repository or a list of it? What are the modules that could reduce our work?
 * Concise - More code is more bugs. Our code should be concise yet clear and let the framework do the hard work.

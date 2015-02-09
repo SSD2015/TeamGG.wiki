@@ -14,7 +14,7 @@ Voter open application. In addition to the list of groups they will see a messag
 
 ## UC4: Scanning from booth
 
-Voter visit the group's booth. They use their device to detect from a physical object located at the booth and the application will show up with that group's information same as when they have manually select that group.
+Voter visits the group's booth. They use their device to detect from a physical object located at the booth and the application will show up with that group's information same as when they have manually select that group.
 
 ## UC5: Groups that has been voted
 
@@ -34,17 +34,17 @@ Voter who has a KU account opens the application and verify their KU account. Ap
 
 ## UC9: Authentication by non-KU student
 
-Voter who are student but aren't KU student opens the application and choose voting for non-KU student. Voter enter the login details given by the system administrator. Application logs them in.
+Voter who are student but aren't KU student opens the application and choose voting for non-KU student. Voter enters login details given by the system administrator. Application logs them in.
 
 ## UC10: Authentication by guest
 
-Guest opens the application. Application present a number. Guest tells the number to the system administrator. The system administrator links the number and the guest's name and organization. Guest select the number and the application logs them in. The application should greets them by their name.
+Guest opens the application. Application presents a number. Guest tells the number to the system administrator. The system administrator links the number and the guest's name and organization. Guest select the number and the application logs them in. The application should greets them by their name.
 
 # Group
 
 ## UC1: Enter group information
 
-Group member receive login information from the system administrator. He use that information and is presented by a form. He enter his data into the form and save it. The system update that information and next time voter open the group's page they will see the new data.
+Group member receive login information from the system administrator. He uses that information and is presented by a form. He enters his data into the form and save it. The system updates that information and next time voter open the group's page they will see the new data.
 
 # Backoffice
 
@@ -52,7 +52,7 @@ Assume that the administrator is authenticated
 
 ## UC1: Configuration
 
-Administrator choose setup. System present a list of configurable parameters. Administrator make some adjustments and indicate the system to save.
+Administrator choose setup. System presents a list of configurable parameters. Administrator makes some adjustments and indicate the system to save.
 
 ## UC2: Add project
 
@@ -60,12 +60,12 @@ Administrator choose project list. System presents a list of projects. Administr
 
 ## UC3: Edit project
 
-Administrator choose project list. System presents a list of projects. Administrator choose one and the system present similar form to group's editing form but it also can add/remove project members. Administrator make changes and indicate system to save.
+Administrator choose project list. System presents a list of projects. Administrator chooses one and the system present similar form to group's editing form but it also can add/remove project members. Administrator make changes and indicate system to save.
 
 ## UC4: Viewing vote result
 
-Administrator choose voting result. System presents a list of projects and their voting score. Projects with highest voting score in each categories will be shown at the top.
+Administrator chooses voting result. System presents a list of projects and their voting score. Projects with highest voting score in each categories will be shown at the top.
 
 ## UC5: Close voting
 
-Administrator choose setup. System present a list of configurable parameters. Administrator unset voting allowed and save.
+Administrator choose setup. System presents a list of configurable parameters. Administrator unset voting allowed and save.

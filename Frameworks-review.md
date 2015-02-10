@@ -37,7 +37,7 @@ To review, we will create a calculator that does addition of two numbers given o
 
 Spark is one of the simplest framework to learn to use. It gives us just enough function of which we can use it to create a calculator from it. Though it may be quite difficult for me, but I think for most of the people who have experienced some of the other frameworks before should be able to learn how to use this framework easily.
 
-it does not really follow the model-view-controller pattern used in other framework since Spark intended to allow the user to create quick web-application in Java with minimal effort.
+It does not really follow the model-view-controller pattern used in other framework since Spark intended to allow the user to create quick web-application in Java with minimal effort.
 
 Ease | Coupling | B&W | Suitability | Health 
 -----|----------|-----|-------------|--------

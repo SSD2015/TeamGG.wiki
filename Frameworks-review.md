@@ -17,23 +17,23 @@ GWT advertises itself as a web application builder and use a novel way of handli
 The scoring is:
 
 * Ease of learning - How easy it could be learned
-* Coupling - Does the components works well with each other? A good way to look at this is how the template interact with the rest of the framework
-* Bells and whistles - Do they have any prebuilt component that could be useful, for example [a built in CRUD admin](https://docs.djangoproject.com/en/1.7/ref/contrib/admin/)?
-* Suitability - Is it suitable for the job? Frameworks that does not contain all components (such as database connector) must be reviewed together with external libraries that does that job
+* Coupling - Does the components works well with each other? A good way to look at this is how the template system interact with the rest of the framework.
+* Bells and whistles - Do they have any prebuilt component that could be useful?
+* Suitability - Is it suitable for the job?
 * Project health - When is the last release and commit?
-* Security - Do they have security features (escaping HTML, XSRF protection, etc.)? How they handle security cases. Do they have a security bounty? Responsible disclosure policy? How many CVE are discovered last year and how they're handled?
-* Documentation - when working with that framework, does the documentation and StackOverflow has the answers you needed to finish your work?
-* Modules - Do they have a module repository or a list of it? What are the modules that could reduce our work?
-* Concise - More code is more bugs. Our code should be concise yet clear and let the framework do the hard work.
+* Security - How they handle security cases. Responsible disclosure policy? How many CVE are discovered last year and how they're handled?
+* Documentation - When working with that framework, does the documentation and StackOverflow has the answers you needed to finish your work?
+* Modules - Do they have a module repository or a list of it?
+* Concise - In your application, do you have to write a lot of codes?
 
-To review, we will create a calculator that does addition of two numbers given on a form. This isn't perfect, as the database and REST system is not tested but it should fits in the duration of this study
+One way we use to review is to create addition calculator. It doesn't review much of the framework but it is small enough to finished in a short time.
 
 ## Spark Framework
 
 *This section is written by @winvaris*
 
 * [Homepage](http://sparkjava.com/)
-* [Calculator](https://github.com/winvaris/chokepedCalculator)
+* [Calculator Source](https://github.com/winvaris/chokepedCalculator)
 
 Spark is one of the simplest framework to learn to use. It gives us just enough function of which we can use it to create a calculator from it. Though it may be quite difficult for me, but I think for most of the people who have experienced some of the other frameworks before should be able to learn how to use this framework easily.
 
@@ -47,15 +47,21 @@ Security | Docs | Modules | Concise | Overall
 ---------|------|---------|---------|---------
     ?    |  9   |    5    |    9    |    7
 
+**Verdict**: This framework provides minimal set of function and should be able to be studied quickly.
+
 ## Play Framework
 
 *This section is written by @tandooky*
 
 * [Homepage](https://www.playframework.com/)
 
-Play Framework is very suitable for learning new framework. It provides tutorial which can explain clearly what it can help creating application. About installing, it seems to be hard if we don't have Homebrew to download Play Framework and activator for starting. To create a new project, a command line is used. It will create basic template for application which is controlled by HTML but you have to set the route of every method that has been called. It also provides a database driver. Many function of Play Framework are documented in its homepage.
+Play Framework is very suitable for learning new framework. It provides tutorial which can explain clearly what it can help when creating applications.
 
-I suggested this framework as a framework to help in our project because it provides functions which support the application and easy for. 
+Installing Play Framework seems to be hard if not using Homebrew to download Play Framework and [TypeSafe Activator](typesafe.com/activator). Creating new project can be done by a command line tool which creates an application boilerplate.
+
+The application is configured to display HTML but you have to manually set the route of every methods that could be called. It also provides a database driver.
+
+The documentation of Play Framework is quite comprehensive and covers many features of it.
 
 Ease | Coupling | B&W | Suitability | Health 
 -----|----------|-----|-------------|--------
@@ -65,22 +71,24 @@ Security | Docs | Modules | Concise | Overall
 ---------|------|---------|---------|---------
     10   |  7   |    6    |    6    |    7
 
+**Verdict**: This framework should to be used in our project. It provides functions relevant to our task and is easy to use.
+
 ## Google Web Toolkit
 
 *This section is written by @awkwin*
 
 * [Homepage](http://www.gwtproject.org)
-* [Calculator](https://whskucalc.appspot.com) [Source](https://github.com/whsatku/gwtcalculator)
+* [Calculator](https://whskucalc.appspot.com) / [Source](https://github.com/whsatku/gwtcalculator)
 
 GWT seems not to be a full stack web framework. Its main task is to aid development of client side application and it doesn't do much on the server side. The documentation even recommends that Javabean is used on the server side.
 
-The documentation for GWT seems to be lacking. Its website doesn't contain every information I need. I need to dive into the Javadocs which is hard to navigate but seems to be well written. StackOverflow has everything else I need.
+The documentation for GWT seems to be lacking. Its website doesn't contain every information I need. I need to dive into the Javadocs which seems to be well written. StackOverflow has everything else I need.
 
-On the plus side client side development is extremely easy. I don't need to write a single line of HTML (the Eclipse plugin can generate boilerplate page automatically) and the application is fully resides on the client side resulting in responsive application.
+On the plus side client side development with GWT is extremely easy. I haven't write a single line of HTML (the Eclipse plugin can generate boilerplate page automatically) and the application is run on the client side completely resulting in fast, responsive application.
 
-For the purpose of creating this review, I have chosen [Jersey](https://jersey.java.net) to be the server side component with [RestyGWT](https://resty-gwt.github.io/) to connect GWT with Jersey. It seems that configuring Jersey to work is quite hard and StackOverflow doesn't have answers to my question (some answer are same as in the docs, some outdated) and it took me over 4 hours to find a *single* XML tag that solved my problem and it is not present in the example code. RestyGWT on the other hands seems simple to use with some rough edges.
+For the purpose of creating this review, I have chosen [Jersey](https://jersey.java.net) to be the server side component with [RestyGWT](https://resty-gwt.github.io/) to connect GWT with Jersey. Configuring Jersey to work is quite hard and StackOverflow doesn't have answers to my question. It took me over 4 hours to find a *single* XML tag that solved my problem and it is not present in the example code. RestyGWT on the other hands seems simple to use with some rough edges.
 
-Installing my apps on App Engine is really simple. One click "deploy to app engine" and it works. I only need to fix the project Java compatibility to Java 7.
+Installing my apps on App Engine is really simple. One click "deploy to app engine" and it works. I only need to fix the project to be compatible and compiled with Java 7.
 
 Ease | Coupling | B&W | Suitability | Health 
 -----|----------|-----|-------------|--------

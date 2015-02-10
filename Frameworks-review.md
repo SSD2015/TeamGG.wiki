@@ -53,13 +53,13 @@ Security | Docs | Modules | Concise | Overall
 
 * [Homepage](https://www.playframework.com/)
 
-Play Framework is very suitable for learning. It provide tutorial which explain clearly what it can done for creating application. About installing, it seen to be hard if we don't have BREW to download play framework and activator for starting. Run the command line, it will create basic template for application which control by HTML but you must set the route of every called method. It also provide the database for collecting and host to upload your stuff. The documents in homepage provide many function of play so it is not too hard for using.   
+Play Framework is very suitable for learning new framework. It provides tutorial which can explain clearly what it can help creating application. About installing, it seems to be hard if we don't have Homebrew to download Play Framework and activator for starting. To create a new project, a command line is used. It will create basic template for application which is controlled by HTML but you have to set the route of every method that has been called. It also provides a database driver. Many function of Play Framework are documented in its homepage.
 
-I suggest this framework to use in class because it provide functions which mainly support the application and easy  for learning. 
+I suggested this framework as a framework to help in our project because it provides functions which support the application and easy for. 
 
 Ease | Coupling | B&W | Suitability | Health 
 -----|----------|-----|-------------|--------
-9/10 |  8/10    | 7/10|  8/10       | 10/10
+  9  |     8    |  7  |      8      |   10
 
 Security | Docs | Modules | Concise | Overall
 ---------|------|---------|---------|---------

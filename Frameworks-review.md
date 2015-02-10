@@ -48,6 +48,8 @@ Security | Docs | Modules | Concise | Overall
 
 * [Homepage](https://www.playframework.com/)
 
+Play Framework is very suitable for learning. It provide tutorial which explain clearly what it can done for creating application. About installing, it seen to be hard if we don't have BREW to download play framework and activator for starting.
+
 Ease | Coupling | B&W | Suitability | Health 
 -----|----------|-----|-------------|--------
      |          |     |             | 

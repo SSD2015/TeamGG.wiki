@@ -59,11 +59,11 @@ I suggested this framework as a framework to help in our project because it prov
 
 Ease | Coupling | B&W | Suitability | Health 
 -----|----------|-----|-------------|--------
-  9  |     8    |  7  |      8      |   10
+  8  |     8    |  7  |      8      |   10
 
 Security | Docs | Modules | Concise | Overall
 ---------|------|---------|---------|---------
-9/10     | 8/10 |  7/10   |  7/10   | 8/10
+    10   |  7   |    6    |    6    |    7
 
 ## Google Web Toolkit
 

@@ -84,11 +84,11 @@ Installing my apps on App Engine is really simple. One click "deploy to app engi
 
 Ease | Coupling | B&W | Suitability | Health 
 -----|----------|-----|-------------|--------
-7/10 | 0/10     | 5/10| 4/10        | 10/10
+7    | 0     | 5  |  4        | 10
 
 Security | Docs | Modules | Concise | Overall
 ---------|------|---------|---------|---------
-10/10    | 4/10 | 8/10    | 7/10    | 5/10
+10    |  10 | 10    |   10    | 10
 
 **Verdict:** Could be good for writing backoffice, but the API should be done with other framework.
 
@@ -97,11 +97,11 @@ Security | Docs | Modules | Concise | Overall
 Name | Ease | Coupling | B&W | Suitability | Health 
 -----|------|----------|-----|-------------|--------
 Spark|   8  |     5    |  3  |      9      |    5
-Play |      |          |     |             | 
+Play |   8  |     8    |  7  |      8      |   10
 GWT  |   7  |     0    |  5  |      4      |   10
 
 Name | Security | Docs | Modules | Concise | Overall
 -----|----------|------|---------|---------|---------
 Spark|     ?    |  9   |    5    |    9    |    7
-Play |          |      |         |         | 
+Play |    10    |  7   |    6    |    6    |    7
 GWT  |    10    |  4   |    8    |    7    |    5

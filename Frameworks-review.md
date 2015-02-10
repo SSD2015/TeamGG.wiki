@@ -88,7 +88,7 @@ Ease | Coupling | B&W | Suitability | Health
 
 Security | Docs | Modules | Concise | Overall
 ---------|------|---------|---------|---------
-10    |  10 | 10    |   10    | 10
+10    |  4  |   8    |   7    | 5
 
 **Verdict:** Could be good for writing backoffice, but the API should be done with other framework.
 

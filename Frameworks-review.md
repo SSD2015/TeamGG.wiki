@@ -33,14 +33,19 @@ To review, we will create a calculator that does addition of two numbers given o
 *This section is written by @winvaris*
 
 * [Homepage](http://sparkjava.com/)
+* [Calculator](https://github.com/winvaris/chokepedCalculator)
+
+Spark is one of the simplest framework to learn to use. It gives us just enough function of which we can use it to create a calculator from it. Though it may be quite difficult for me, but I think for most of the people who have experienced some of the other frameworks before should be able to learn how to use this framework easily.
+
+it does not really follow the model-view-controller pattern used in other framework since Spark intended to allow the user to create quick web-application in Java with minimal effort.
 
 Ease | Coupling | B&W | Suitability | Health 
 -----|----------|-----|-------------|--------
-     |          |     |             | 
+  8  |     5    |  3  |      9      |    5
 
 Security | Docs | Modules | Concise | Overall
 ---------|------|---------|---------|---------
-         |      |         |         | 
+    ?    |  9   |    5    |    9    |    7
 
 ## Play Framework
 
@@ -91,12 +96,12 @@ Security | Docs | Modules | Concise | Overall
 
 Name | Ease | Coupling | B&W | Suitability | Health 
 -----|------|----------|-----|-------------|--------
-Spark|      |          |     |             | 
+Spark|   8  |     5    |  3  |      9      |    5
 Play |      |          |     |             | 
-GWT  | 7/10 | 0/10     | 5/10| 4/10        | 10/10
+GWT  |   7  |     0    |  5  |      4      |   10
 
 Name | Security | Docs | Modules | Concise | Overall
 -----|----------|------|---------|---------|---------
-Spark|          |      |         |         | 
+Spark|     ?    |  9   |    5    |    9    |    7
 Play |          |      |         |         | 
-GWT  | 10/10    | 4/10 | 8/10    | 7/10    | 5/10
+GWT  |    10    |  4   |    8    |    7    |    5

@@ -2,6 +2,7 @@
 
 * [[Home|Home]]
 * [[Who are Team GG|Team GG]]
+* [[Vision statement]]
 * [[Frameworks review]]
 
 ## [[SRS|Software Requirements Specification]]

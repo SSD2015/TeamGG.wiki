@@ -113,3 +113,5 @@ Name | Security | Docs | Modules | Concise | Overall
 Spark|     ?    |  9   |    5    |    9    |    7
 Play |    10    |  7   |    6    |    6    |    7
 GWT  |    10    |  4   |    8    |    7    |    5
+
+(Which framework do you recommend using?  Play, I believe.)

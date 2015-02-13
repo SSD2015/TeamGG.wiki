@@ -2,7 +2,7 @@
 
 Note: to view UML use [PlantUML Server](http://www.plantuml.com/plantuml/)
 
-```uml
+```
 class Voter{
   name
   type
@@ -47,8 +47,10 @@ class AppBuild {
 
 Voter "1" -- "*" Vote : makes
 VoteCategory "1" -- "*" Vote : has
-Group "1" -- "1..*" Participants : < belongs to
-Participant "*" -- "1..*" Voter : are
+Vote "1" -- "1" Project : for
+
+Group "1" -- "1..*" Participant : < belongs to
+Participant "1" -- "1" Voter : are
 Group "1" -- "1" Project : creates
 Project "1" -- "*" Screenshot : has
 Project "1" -- "*" AppBuild : has
@@ -56,4 +58,4 @@ Project "1" -- "*" AppBuild : has
 
 Note: The diagram below could be outdated from the markup. If you edit this page, please regenerate the image URL.
 
-![PlantUML](http://www.plantuml.com:80/plantuml/png/RP71JiCm38RlUGghHwHDshNY0Xou8Y7jYapgTO4qZkmKCIRUdJJLsZ3jPCl-RF_vOpsgmfuJoTa011meXtIAKs3fCRWVJ8w3-JN6Bl34gcMX_-KdJDIpdAvNBT2py1YXQgldV2CdEVBAlQ0aPrt4aCvLLVY3RAhdEr8hBXQ5-HZsA_rgXIZeaUS15phwdkA0VQNe8SR7qVckCD5ZEh0CEVqYqNdfmVcYT8oH9RrP3fsxE5ACWsRNm6O3pLrJN80M1lmaDRKbDw0ZgfaDkVHsssrkLu_NZDt3EtaElK9YK_NAgdLgbj82va-vsjeiphMGJScAr5mgbQpAi5dS3MQngn1_)
+![PlantUML](http://www.plantuml.com:80/plantuml/png/RP51JyCm38Nl-HLMZqYRnBNY0Xou8Y5nHIRrka0QHqwA61F_7JVHkZ3jz2Bxi_twQZsc1A-SIOu68E14AlaG5s4PCRWVp8w3-JN6hl329ij2_ykFc6baELokMg4duJb2qqwUzOO-LFdCFQDaPrt4a8zDLVY3R6xd1qfMN2mEzHYEP_h52b58Uwu3BWpqlUY4O-FeFiQ7sVcXCD5Zth5C-lmYINNfpldYT8wH9RzP3eCx9LA2W-wsWyq6kfkkf00zJFX9oRIHN87sM96rfNBwn1xKXp4rhxM_tUfqaurYT_1EdiEO8BDfMytIwh87rFzriR6zg7cfsMHEbSPnasNrVOLPaop47m00)

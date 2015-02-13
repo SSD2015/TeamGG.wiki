@@ -3,6 +3,8 @@
 Note: to view UML use [PlantUML Server](http://www.plantuml.com/plantuml/)
 
 ```
+left to right direction
+
 class Voter{
   name
   type
@@ -58,4 +60,4 @@ Project "1" -- "*" AppBuild : has
 
 Note: The diagram below could be outdated from the markup. If you edit this page, please regenerate the image URL.
 
-![PlantUML](http://www.plantuml.com:80/plantuml/png/RP51JyCm38Nl-HLMZqYRnBNY0Xou8Y5nHIRrka0QHqwA61F_7JVHkZ3jz2Bxi_twQZsc1A-SIOu68E14AlaG5s4PCRWVp8w3-JN6hl329ij2_ykFc6baELokMg4duJb2qqwUzOO-LFdCFQDaPrt4a8zDLVY3R6xd1qfMN2mEzHYEP_h52b58Uwu3BWpqlUY4O-FeFiQ7sVcXCD5Zth5C-lmYINNfpldYT8wH9RzP3eCx9LA2W-wsWyq6kfkkf00zJFX9oRIHN87sM96rfNBwn1xKXp4rhxM_tUfqaurYT_1EdiEO8BDfMytIwh87rFzriR6zg7cfsMHEbSPnasNrVOLPaop47m00)
+![PlantUML](http://www.plantuml.com:80/plantuml/png/RP6nJiGm38RtF8NL4UbEOgrOW84L2OaLcTJj1T8uSbB4SUBTSLEr5qutsR8_st_-UEepP0Pnmo53vuHiTXoCiHvJWbVE92S3470a3VaOvy0oO70_MD3V6fxPP5deV_aHCmqinyjL6_GaF4Mesicptj148v-vPvJih8iOygcg2d-ey7g-esJ5nQ9GZ-5mfb-i48Lqu6N0XOw-vpZYK2cwZ_5XShuhJFIOUvPHqo-Ij2pjdIzAfnXPyflbqBdLaM8SDBSDx7RGt3J51MXXn4zAfhRa2dJ01TbQ6jOdjg0wZ5dyslhxlKvNtYXs1-_aEGn9lzVKhMhfeh85rF-ws5XVLBzKR39hfL9SURdeli9iJXRY3m00)

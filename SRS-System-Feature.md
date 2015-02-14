@@ -62,7 +62,7 @@ Administrator choose project list. System presents a list of projects. Administr
 
 Administrator choose project list. System presents a list of projects. Administrator chooses one and the system present similar form to group's editing form but it also can add/remove project members. Administrator make changes and indicate system to save.
 
-## UC4: Viewing vote result
+## UC4: View vote result
 
 Administrator chooses voting result. System presents a list of projects and their voting score. Projects with highest voting score in each categories will be shown at the top.
 

@@ -17,7 +17,7 @@ GWT advertises itself as a web application builder and use a novel way of handli
 The scoring is:
 
 * Ease of learning - How easy it could be learned
-* Coupling - Does the components works well with each other? A good way to look at this is how the template system interact with the rest of the framework.
+* Cohesion - Do the components works well with each other? A good way to look at this is how the template system interact with the rest of the framework.
 * Bells and whistles - Do they have any prebuilt component that could be useful?
 * Suitability - Is it suitable for the job?
 * Project health - When is the last release and commit?
@@ -39,7 +39,7 @@ Spark is one of the simplest framework to learn to use. It gives us just enough 
 
 It does not really follow the model-view-controller pattern used in other framework since Spark intended to allow the user to create quick web-application in Java with minimal effort.
 
-Ease | Coupling | B&W | Suitability | Health 
+Ease | Cohesion | B&W | Suitability | Health 
 -----|----------|-----|-------------|--------
   8  |     5    |  3  |      9      |    5
 
@@ -63,7 +63,7 @@ The application is configured to display HTML but you have to manually set the r
 
 The documentation of Play Framework is quite comprehensive and covers many features of it.
 
-Ease | Coupling | B&W | Suitability | Health 
+Ease | Cohesion | B&W | Suitability | Health 
 -----|----------|-----|-------------|--------
   8  |     8    |  7  |      8      |   10
 
@@ -90,7 +90,7 @@ For the purpose of creating this review, I have chosen [Jersey](https://jersey.j
 
 Installing my apps on App Engine is really simple. One click "deploy to app engine" and it works. I only need to fix the project to be compatible and compiled with Java 7.
 
-Ease | Coupling | B&W | Suitability | Health 
+Ease | Cohesion | B&W | Suitability | Health 
 -----|----------|-----|-------------|--------
 7    | 0     | 5  |  4        | 10
 
@@ -102,7 +102,7 @@ Security | Docs | Modules | Concise | Overall
 
 ## Summary
 
-Name | Ease | Coupling | B&W | Suitability | Health 
+Name | Ease | Cohesion | B&W | Suitability | Health 
 -----|------|----------|-----|-------------|--------
 Spark|   8  |     5    |  3  |      9      |    5
 Play |   8  |     8    |  7  |      8      |   10
@@ -113,3 +113,5 @@ Name | Security | Docs | Modules | Concise | Overall
 Spark|     ?    |  9   |    5    |    9    |    7
 Play |    10    |  7   |    6    |    6    |    7
 GWT  |    10    |  4   |    8    |    7    |    5
+
+(Which framework do you recommend using?  Play, I believe.)

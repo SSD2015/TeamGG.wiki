@@ -7,3 +7,4 @@ Some key pages:
 * [[Software Requirements Specification]]
 * [[Requirements note]]
 * [[Frameworks review]]
+* [Private Team GG wiki](https://gg.whs.in.th) (note: only Team GG members and instructors can access)

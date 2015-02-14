@@ -2,21 +2,21 @@
 
 ## UC1: Make a vote
 
-Assuming voter has already identified themselves, they open the application and see a list of groups. They select a group to vote for. They see the project's information and voting categories. They enter their scores into the voting form and system will show that the voting has been registered.
+Assuming voter has already identified themselves, they open the application and see a list of groups. They select a group to vote for. They see the group's project information and voting categories. They enter their scores into the voting form and system will show that the voting has been registered.
 
-## UC2: Editing a vote
+## UC2: Edita vote
 
 Voter open the application, select a group they wish to change the vote and go to the voting form. They see their latest scores. They make their adjustments and system will show that the voting has been registered.
 
-## UC3: Viewing vote time left
+## UC3: View vote time left
 
 Voter open application. In addition to the list of groups they will see a message indicating the vote closing time.
 
-## UC4: Scanning from booth
+## UC4: Scan from booth
 
 Voter visits the group's booth. They use their device to detect from a physical object located at the booth and the application will show up with that group's information same as when they have manually select that group.
 
-## UC5: Groups that has been voted
+## UC5: View list of groups that have been voted
 
 Voter open application. In the list of groups there will be a visual indicator that that group has been voted. If a group is partially voted (the vote was filled in but not for all categories) it is displayed same as non-voted group.
 
@@ -62,7 +62,7 @@ Administrator choose project list. System presents a list of projects. Administr
 
 Administrator choose project list. System presents a list of projects. Administrator chooses one and the system present similar form to group's editing form but it also can add/remove project members. Administrator make changes and indicate system to save.
 
-## UC4: Viewing vote result
+## UC4: View vote result
 
 Administrator chooses voting result. System presents a list of projects and their voting score. Projects with highest voting score in each categories will be shown at the top.
 

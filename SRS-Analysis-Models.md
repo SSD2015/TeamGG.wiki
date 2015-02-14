@@ -47,6 +47,9 @@ class AppBuild {
   support_condition
 }
 
+class Admin{
+}
+
 Voter "1" -- "*" Vote : makes
 VoteCategory "1" -- "*" Vote : has
 Vote "1" -- "1" Project : for
@@ -56,8 +59,12 @@ Participant "1" -- "1" Voter : are
 Group "1" -- "1" Project : creates
 Project "1" -- "*" Screenshot : has
 Project "1" -- "*" AppBuild : has
+Admin "1" -- "*" Group :  manage
+Admin "1" -- "*" Project :  manage
+Admin "1" -- "*" VoteCategory : create
+Admin "1" -- "1" Voter : is
 ```
 
 Note: The diagram below could be outdated from the markup. If you edit this page, please regenerate the image URL.
 
-![PlantUML](http://www.plantuml.com:80/plantuml/png/RP6nJiGm38RtF8NL4UbEOgrOW84L2OaLcTJj1T8uSbB4SUBTSLEr5qutsR8_st_-UEepP0Pnmo53vuHiTXoCiHvJWbVE92S3470a3VaOvy0oO70_MD3V6fxPP5deV_aHCmqinyjL6_GaF4Mesicptj148v-vPvJih8iOygcg2d-ey7g-esJ5nQ9GZ-5mfb-i48Lqu6N0XOw-vpZYK2cwZ_5XShuhJFIOUvPHqo-Ij2pjdIzAfnXPyflbqBdLaM8SDBSDx7RGt3J51MXXn4zAfhRa2dJ01TbQ6jOdjg0wZ5dyslhxlKvNtYXs1-_aEGn9lzVKhMhfeh85rF-ws5XVLBzKR39hfL9SURdeli9iJXRY3m00)
+![PlantUML](http://www.plantuml.com/plantuml/png/TP6nJiGm38RtF8NL4UbEOgrO3WPM92HMPD9SBz36KP8YZXFlZfkehLkEoP7zsVxzHtSO8xnGCk6Y01psXaCw-p5GQD7PRqoMdFfHIi_mo4PDmQpJ3vXCI-6y7JL3Zu463w8SE-8T_E182_U48LbjFRfq4Tb0xqOdsT-Og8FrMI4lmtQXdtKmniKJbGRh6lCrnXvReUZW_VrWkoOpliDqfD3pyzE4M8OURPUL3jvJIA-QN6FNZXoQthgiCni9rMq5knrKDrLs1MheySD49Isw0fsm87E9mtHo3QnBgUBVND_lkLjunTWTl9cEN1iXaP8bCRIeh07v_pOJvKRsZyL6DMM4Ok5jqNs5cPqjH3P9rilc6jWSDtx97s1HyY-oSdHIlC74mJR-0W00)

@@ -13,10 +13,10 @@ Students, or participants are the main target of the camp. They participate in a
 
 Students make up the most of the voters group.
  
-### Project
+### Project / Product
 Each group in Exceed Camp has a goal of create an application (in recent camps it is a mobile application) under limited time (in past camp it is an entire day and night). The application could also be a game.
 
-### Project group
+### Group / Project group
 There are around 6 groups in Exceed camp with each group containing around 7 students.
 
 ### Group staff

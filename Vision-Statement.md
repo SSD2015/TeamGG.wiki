@@ -1,4 +1,4 @@
-Prepared by [[Team GG|Team GG]]
+[[_TOC_]]
 
 # Background, Requirements, and Opportunity
 ## Background

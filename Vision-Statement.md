@@ -1,17 +1,12 @@
 [[_TOC_]]
 
-# Background, Requirements, and Opportunity
+# Introduction
 ## Background
 Exceed camp is a software development camp held by the Department of Computer Engineering, Kasetsart University (Bangkhen Campus). Most first year students will attend this camp every year. They will have to create a project under a theme under a limited time and there will be a vote for the best project.
 
 In Exceed camp 11, held in 2014 every voters must enter their vote into a computer kiosk. There are several problems with this way of voting: the voters must queue up and expanding the queue is not feasible, there are no information on projects except for the name.
 
-The goal of creating Exceed Vote application is to helps the organizers of the camp collect voting result easily and encourage participation from the participants.
-
-## Opportunity
-The customer expects that every participant should have an internet connected smartphone. Using smartphones, they can place vote result from their phone with ease.
-
-There also could be additional features that employ smartphone features such as trying the project with their own phone (which couldn't be done in the past) and QR code or NFC scanning to confirm that the voter has really viewed the project's booth.
+The goal of creating Exceed Vote is to helps the organizers of the camp collect voting result easily and encourage participation from the participants. Exceed Vote runs on participants' smartphones which eliminate the voting queue entirely so that the participants will have more time to visit others' booth.
 
 ## Business Objectives and Success Criteria
 1. There will be increase of number of voters.
@@ -35,40 +30,16 @@ There also could be additional features that employ smartphone features such as 
 
 # Vision of the Solution
 ## Vision Statement
-When voter opened the application, a list of groups is presented.
+Exceed Vote is a mobile application that allows voters to place vote for the best project of Exceed Camp. From the application, they will be able to see list of all projects, their description and even screenshots. After they have learned about that project they can place their vote directly in the application and change their vote at any time. The mobile application is designed with Kasetsart's environment in mind, but also could be used by students from other university and visitors.
 
-![Home page](ui/home.png)
+Exceed Vote is flexible for the organizer. Many things such as voting categories could be changed. Realtime voting result is provided so that the organizer would know whether to encourage more participation from the students.
 
-Voter tap on a group. That group's project information is displayed along with voting form.
-
-![Group page](ui/group.png)
-
-If the user change their vote in the "best" type of voting, a dialog will show to confirm their change and tell them their previous choice.
-
-![Best voting change](ui/change.png)
-
-### Group application
-
-Any member of the group may enter this page to edit their information.
-
-![Group backoffice](ui/groupbackoffice.png)
-
-### Backoffice
-
-![Admin menu](ui/adminmenu.png)
-
-![Admin configuration](ui/adminconfig.png)
-
-![Admin group configuration](ui/groupconfig.png)
-
-If a group is selected an interface similar to group's backoffice page is shown but member of the group can be edited
-
-![Admin voting result](ui/voteresult.png)
+*New interactive mockup incoming soon*
 
 ## Major Features
 1. Has list and comprehensive information of projects
 2. Vote can be changed any time before closing time
-3. Has real time voting result
+3. Has real time voting summary
 4. Voting categories can be configured
 
 ## Assumptions and Dependencies
@@ -93,11 +64,11 @@ If a group is selected an interface similar to group's backoffice page is shown 
 
 # Business Context
 ## Stakeholder Profiles
-Stakeholder | Major Value                  | Attitude                       | Major Interest
-------------|------------------------------|--------------------------------|-------------------
-Customer    | Increased camp participation | wish to help organizer         | Attractiveness to student
-Organizer   | Simple organization          | doesn't want application to get in their way too much | Fast voting result and participation
-Voters      | Get the job done quickly     | may not be attentive to voting | View others' product
+Stakeholder | Major Value                  | Major Interest
+------------|------------------------------|-----------------------------
+Instructor  | Camp participation           | Attractiveness to student
+Organizer   | Simple organization          | Simple polling and increased participation
+Voters      | Get the job done quickly     | View others' product
 
 ## Operating Environment
 Exceed Camp is held on a remote location (could be other than Kasetsart University, Bangkhen Campus). The site should have internet connection but could be unreliable.

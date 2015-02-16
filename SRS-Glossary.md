@@ -3,18 +3,23 @@
 
 (Note: The format could be changed)
 
-### Organizers
+### Organizers / Admin
 The organizers of Exceed Camp are mostly sophomores students. The duty of the organizer is to keep students interested in the camp by holding activities, entertaining, teaching and providing guideline. They aren't part of the "student" group which means that they do not participate in project activity (or limited participation in case of group staff).
 
 The organizer group also includes the instructors which should be under 5 people.
 
-### Students
+### Participants / Student
 Students, or participants are the main target of the camp. They participate in activities as a group and they must create a project.
 
 Students make up the most of the voters group.
  
 ### Project / Product
 Each group in Exceed Camp has a goal of create an application (in recent camps it is a mobile application) under limited time (in past camp it is an entire day and night). The application could also be a game.
+
+### App Build
+If the product contains an installable software, that software is called an app build.
+
+One project may have multiple app builds. For example, one APK for Android and one IPK for iOS.
 
 ### Group / Project group
 There are around 6 groups in Exceed camp with each group containing around 7 students.

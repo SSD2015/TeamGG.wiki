@@ -5,6 +5,10 @@ Some key pages:
 * [[Who are Team GG?|Team GG]]
 * [[Vision statement]]
 * [[Software Requirements Specification]]
-* [[Requirements note]]
 * [[Frameworks review]]
-* [Private Team GG wiki](https://gg.whs.in.th) (note: only Team GG members and instructors can access)
+* [[Domain model and other UML diagrams|SRS Analysis Models]]
+
+----
+
+* [[Requirements note]]
+* [Private Team GG wiki](https://gg.whs.in.th)

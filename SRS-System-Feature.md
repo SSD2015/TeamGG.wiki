@@ -52,20 +52,20 @@ Assume that the administrator is authenticated
 
 ## UC1: Configuration
 
-Administrator choose setup. System presents a list of configurable parameters. Administrator makes some adjustments and indicate the system to save.
+Administrator indicates the intention to configure the system. System presents a list of configurable parameters. Administrator makes some adjustments and indicate the system to save.
 
 ## UC2: Add project
 
-Administrator choose project list. System presents a list of projects. Administrator choose add project and enter the project name, the account of the project members. Administrator then tell the group to enter the website and enter their information. (See Group UC1)
+Administrator indicates the intention to setup projects. System presents a list of projects. Administrator choose add project and enter the project name, the account of the project members. Administrator then tell the group to enter the website and enter their information. (See Group UC1)
 
 ## UC3: Edit project
 
-Administrator choose project list. System presents a list of projects. Administrator chooses one and the system present similar form to group's editing form but it also can add/remove project members. Administrator make changes and indicate system to save.
+Administrator indicates the intention to setup projects. System presents a list of projects. Administrator chooses one and the system present similar form to group's editing form but it also can add/remove project members. Administrator make changes and indicate system to save.
 
 ## UC4: View vote result
 
-Administrator chooses voting result. System presents a list of projects and their voting score. Projects with highest voting score in each categories will be shown at the top.
+Administrator indicates the intention to view voting result. System presents a list of projects and their voting score. Projects with highest voting score in each categories will be shown at the top.
 
 ## UC5: Close voting
 
-Administrator choose setup. System presents a list of configurable parameters. Administrator unset voting allowed and save.
+Administrator indicates the intention to configure the system. System presents a list of configurable parameters. Administrator unset voting allowed and save.

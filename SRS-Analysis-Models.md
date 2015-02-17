@@ -3,6 +3,13 @@
 Note: to view UML use [PlantUML Server](http://www.plantuml.com/plantuml/)
 
 ```
+hide stereotype
+skinparam class {
+	BackgroundColor PaleGreen
+	ArrowColor #444499
+	BorderColor SpringGreen
+}
+
 class Voter{
   name
   type
@@ -66,4 +73,4 @@ Admin "1" -- "1" Voter : is
 
 Note: The diagram below could be outdated from the markup. If you edit this page, please regenerate the image URL.
 
-![PlantUML](http://www.plantuml.com:80/plantuml/png/TP6nJiGm38RtF8NL4UbEOgrO3WPM92HMPD9SBz36KP8YZXFlZjkegLkEoP7zsVxzHtSO8xnGCk6Y01psXaCw-p5GQD7PRqoMdFfHIXTuPAEcODRf1qocfN3UZYhGOw31WoZ7ZdW7FpZImZrXI5PRZovTH3RGkz59zZScwc3zf92NORlGppeOu-A9SeDrZVaQOu-jK7Jm_dwmNJCnliDqfD3pyzE4c8SURJSf7Roda5urkSQk7JaqlNL55ASdFw6whM2tW-gccio16dhyC559fwv09yn8AN6OBw-1vIcLRIpr_PwxXMMCtS6RwSYr4H8fMH93iyeQaBznCr5kP1jPR5HpHYWM5cVTLvXYS2OchsGzRww1pN7Zp_m15YN_8Yj7PyKRJ1niuoy0)
+![PlantUML](http://www.plantuml.com:80/plantuml/png/TP6nRW8n38PdyXJMTQi4QgKke2x0m8g4rBLoxyoHSXT7JcXBKT-zvYAEG6aMH_ON-_UVZQq8GYGXZdjF9cojyoZOGjbW270mWncMsrfuvwevDoomn8OMGkJCO2h2dobxzwHdF5QSfI99oPKNw-e4_nYJMhwmZZiO08SjQUZc0h3KwEmtHijNy94D9GjTfkSOgMRPNxVgeOMAzf2LGyCwGoyQ-SmjKQ8jhKSN3rbM-9tAcB-lA9HYVQTGXs5zfbVbSScmuVJ0keg-Zh75EbCqzNwsiqtLCRx1k6PfzVf14bBJjMqwfJllMU9hoQwobuvCgzQwNfIcEp-XU2nWE8JYlkZCWGcqkALWSgTkG1jCI5_ISDfy0YhFc6HZNn-Dz7LccMBFy4ODkpf0P9ENYeVHwDmt2Pq0wazUDSs7gfEgDvXJ9XETkPoats1wZnFHsPNNq-G9g3_k-3b_WBEIVv4BKq-Ahx1iOHj-0G00)

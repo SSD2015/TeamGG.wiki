@@ -4,7 +4,7 @@
 
 Assuming voter has already identified themselves, they open the application and see a list of groups. They select a group to vote for. They see the group's project information and voting categories. They enter their scores into the voting form and system will show that the voting has been registered.
 
-## UC2: Edita vote
+## UC2: Edit a vote
 
 Voter open the application, select a group they wish to change the vote and go to the voting form. They see their latest scores. They make their adjustments and system will show that the voting has been registered.
 

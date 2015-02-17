@@ -26,6 +26,7 @@ class VoteCategory{
 }
 
 class Group {
+  number
   name
   slogan
   logo
@@ -73,4 +74,4 @@ Admin "1" -- "1" Voter : is
 
 Note: The diagram below could be outdated from the markup. If you edit this page, please regenerate the image URL.
 
-![PlantUML](http://www.plantuml.com:80/plantuml/png/TP6nRW8n38PdyXJMTQi4QgKke2x0m8g4rBLoxyoHSXT7JcXBKT-zvYAEG6aMH_ON-_UVZQq8GYGXZdjF9cojyoZOGjbW270mWncMsrfuvwevDoomn8OMGkJCO2h2dobxzwHdF5QSfI99oPKNw-e4_nYJMhwmZZiO08SjQUZc0h3KwEmtHijNy94D9GjTfkSOgMRPNxVgeOMAzf2LGyCwGoyQ-SmjKQ8jhKSN3rbM-9tAcB-lA9HYVQTGXs5zfbVbSScmuVJ0keg-Zh75EbCqzNwsiqtLCRx1k6PfzVf14bBJjMqwfJllMU9hoQwobuvCgzQwNfIcEp-XU2nWE8JYlkZCWGcqkALWSgTkG1jCI5_ISDfy0YhFc6HZNn-Dz7LccMBFy4ODkpf0P9ENYeVHwDmt2Pq0wazUDSs7gfEgDvXJ9XETkPoats1wZnFHsPNNq-G9g3_k-3b_WBEIVv4BKq-Ahx1iOHj-0G00)
+![PlantUML](http://www.plantuml.com:80/plantuml/png/TP51JyCm38NFv5TOvOR411ANJLms3bmdJUAAJ6kwi3QEd0mO4_yTjz7Qh40lYUolViylMriHX4X270-UJDXPvr6mXRB14E1eBbPOxchXlQiUk661DJRqA4JEN2n5-2DLB-_qcyyLPwb8Kd7ZnRewmT_6f95Fh7970-2m9JrwNG2M6ftzmcXv0dTiA5delFo0aMgMmtJK03sgQGzTsxgAFaSiDAnQUj6JHtwD4crfFRfupAh2RrH6o6Gg2gLOtpjLKQn7UbDsouOjnpDXssATELjwlzhRfkePts1yPMdr-auIqj1Ns_HEzzwpnEUINMNFarbMhNM3AIttkK9nMy3rDHHNHHyIBA357GMJ9_O7jCM432qzJfilGEqPa-8S-hEP_fr5fjWzl533hWuGsUIjucOs6-Scemj0VT79q5nKarI_mPmgcUaivMJz3sR8E15zN7a_AIz0yt7Tu_m2HYV_8cUXdXnFi6nX6tu0)

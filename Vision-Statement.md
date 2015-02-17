@@ -32,9 +32,9 @@ The goal of creating Exceed Vote is to helps the organizers of the camp collect 
 ## Vision Statement
 Exceed Vote is a mobile application that allows voters to place vote for the best project of Exceed Camp. From the application, they will be able to see list of all projects, their description and even screenshots. After they have learned about that project they can place their vote directly in the application and change their vote at any time. The mobile application is designed with Kasetsart's environment in mind, but also could be used by students from other university and visitors.
 
-Exceed Vote is flexible for the organizer. Many things such as voting categories could be changed. Realtime voting result is provided so that the organizer would know whether to encourage more participation from the students.
+[Mobile application mockup](http://gg.whs.in.th/mockup/mobile.html#mobile/)
 
-*New interactive mockup incoming soon*
+Exceed Vote is flexible for the organizer. Many things such as voting categories could be changed. Realtime voting result is provided so that the organizer would know whether to encourage more participation from the students.
 
 ## Major Features
 1. Has list and comprehensive information of projects

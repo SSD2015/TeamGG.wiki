@@ -54,7 +54,7 @@ VoteCategory "1" -- "*" Vote : has
 Vote "1" -- "1" Project : for
 
 Group "1" -- "1..*" Participant : < belongs to
-Participant "1" -- "1" Voter : are
+Participant "0..1" -- "1" Voter : are
 Group "1" -- "1" Project : creates
 Project "1" -- "*" Screenshot : has
 Project "1" -- "*" AppBuild : has

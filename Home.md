@@ -4,6 +4,7 @@ Some key pages:
 
 * [[Who are Team GG?|Team GG]]
 * [[Vision statement]]
+* [Mockup](http://gg.whs.in.th/mockup/)
 * [[Software Requirements Specification]]
 * [[Frameworks review]]
 * [[Domain model and other UML diagrams|SRS Analysis Models]]

@@ -1,36 +1,6 @@
 ## User Interface
 
-### Voter application
-
-When opening the application, a list of groups is presented.
-
-![Home page](ui/home.png)
-
-User tap on a group. Their project information is displayed along with voting form.
-
-![Group page](ui/group.png)
-
-If the user change their vote in the "best" type of voting, a dialog will show to confirm their change and tell them their previous choice.
-
-![Best voting change](ui/change.png)
-
-### Group application
-
-Any member of the group may enter this page to edit their information.
-
-![Group backoffice](ui/groupbackoffice.png)
-
-### Backoffice
-
-![Admin menu](ui/adminmenu.png)
-
-![Admin configuration](ui/adminconfig.png)
-
-![Admin group configuration](ui/groupconfig.png)
-
-If a group is selected an interface similar to group's backoffice page is shown but member of the group can be edited
-
-![Admin voting result](ui/voteresult.png)
+[Interface mockup](http://gg.whs.in.th/mockup/)
 
 ## Software Interface
 

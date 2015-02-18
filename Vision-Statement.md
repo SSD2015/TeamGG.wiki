@@ -2,11 +2,11 @@
 
 # Introduction
 ## Background
-Exceed camp is a software development camp held by the Department of Computer Engineering, Kasetsart University (Bangkhen Campus). Most first year students will attend this camp every year. They will have to create a project under a theme under a limited time and there will be a vote for the best project.
+Exceed camp is a software development camp held by the Department of Computer Engineering, Kasetsart University (Bangkhen Campus). Most of the first year students will attend this camp every year. They will have to create a project under a theme under a limited time and there will be a vote for the best project.
 
 In Exceed camp 11, held in 2014, every voters must enter their vote into a computer kiosk. There are several problems with this way of voting: the voters must queue up, expanding the queue is not feasible and there are no information on projects except for the name.
 
-The goal of creating Exceed Vote is to helps the organizers of the camp collect voting result easily and encourage participation from the participants. Exceed Vote runs on participants' smartphones which eliminate the voting queue entirely so that the participants will have more time to visit others' booth.
+The goal of creating Exceed Vote is to help the organizers of the camp to collect voting result easily and encourage participation from the participants. Exceed Vote runs on participants' smartphones which can eliminate the voting queue entirely so that the participants will have more time to visit other booths.
 
 ## Business Objectives and Success Criteria
 1. There will be increase of number of voters.

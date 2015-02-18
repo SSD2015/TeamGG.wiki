@@ -29,7 +29,6 @@ class Group {
   number
   name
   slogan
-  logo
 }
 
 class Participant{
@@ -39,6 +38,7 @@ class Project {
   name
   description
   tag
+  logo
 }
 
 class Screenshot {

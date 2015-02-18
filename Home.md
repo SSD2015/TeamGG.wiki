@@ -12,5 +12,4 @@ Some key pages:
 ----
 
 * [[Requirements note]]
-* [[Mockup feedback]]
 * [Private Team GG wiki](https://gg.whs.in.th)

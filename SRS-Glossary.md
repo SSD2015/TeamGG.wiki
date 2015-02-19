@@ -1,5 +1,5 @@
 ### Exceed Camp
-7 day camp for students under Kasetsart University Computer Engineering department. The goal of Exceed camp is to stimulate students to think laterally and able to work in groups under limited time.
+7 days camp for students under Kasetsart University Computer Engineering department. The goal of Exceed camp is to stimulate students to think laterally and able to work in groups under limited time.
 
 (Note: The format could be changed)
 

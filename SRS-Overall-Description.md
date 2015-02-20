@@ -17,10 +17,10 @@ There are four groups of users who use this application. A user could belong to 
 1. Voters. They can access the application during the camp and place votes. This group is separated into
    1. Students. They are the creator of the projects and in addition to voting, they may edit their own project
    2. Instructors
-   3. Visitor (who has been given access by the organizer)
+   3. Visitor (who have been given access by the organizer)
 2. Instructors. They might want to access to the same data organizers receive and are usually voters too.
 3. Organizers. They want to customize the application, add projects and see the voting result. They might also be voters.
-4. Visitors who has opened the application after the camp has ended might want to see the voting result and list of projects
+4. Public member who has opened the application after the camp has ended might want to see the voting result and list of projects
 
 ## Operating Environment
 

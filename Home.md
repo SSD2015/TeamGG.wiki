@@ -12,4 +12,4 @@ Some key pages:
 ----
 
 * [[Requirements note]]
-* [Private Team GG wiki](https://gg.whs.in.th)
+* [Private Team GG wiki](https://gg.whs.in.th/wiki/)

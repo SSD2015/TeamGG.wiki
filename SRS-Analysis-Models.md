@@ -83,4 +83,4 @@ If you need it, please design it or ask @whs to make one.
 
 ## Swagger API
 
-The API is documented as Swagger API at [Swagger UI](http://petstore.swagger.io/?url=http%3A%2F%2Fgg.whs.in.th%2Fswagger.json) ([source](http://gg.whs.in.th/swagger.json))
+The API is documented as Swagger API at [Swagger UI](http://online.swagger.io/?url=http%3A%2F%2Fgg.whs.in.th%2Fswagger.json) ([source](http://gg.whs.in.th/swagger.json))

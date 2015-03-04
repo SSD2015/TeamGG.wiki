@@ -19,7 +19,7 @@ See [[SRS Glossary]]
 6. The server can be located locally or remotely
 
 ## Use Case View
-See [[SRS System Features]]
+See [[SRS System Feature]]
 ### Architecturally-Significant Use Cases
 #### UC1: Make a vote
 Assuming voter has already identified themselves, they open the application and see a list of groups. They select a group to vote for. They see the group's project information and voting categories. They enter their scores into the voting form and system will show that the voting has been registered.

@@ -4,6 +4,7 @@
 * [[Who are Team GG|Team GG]]
 * [[Vision statement]]
 * [[Frameworks review]]
+* [[SAD|Software Architecture Document]]
 
 ## [[SRS|Software Requirements Specification]]
 

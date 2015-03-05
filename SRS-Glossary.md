@@ -33,6 +33,15 @@ Visitor are people who are invited by the instructor to be a voter or spectator 
 ### Voting
 Exceed Camps in the past ask students to vote for the best project in each categories by picking a group they liked the most.
 
+### Voting category
+Voters place vote in a category.
+
+### Best of vote
+In "best-of" style voting category a voter can select only one project to vote for.
+
+### Star voting/Numeric voting
+In star voting a voter can assign a numeric values in a range to every projects.
+
 ### Backend
 A part of the application that handles all logic and communicates with the mobile application
 

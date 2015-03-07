@@ -2,6 +2,7 @@
 
 * [[Home|Home]]
 * [[Who are Team GG|Team GG]]
+* [[Installation Guide]]
 * [[Vision statement]]
 * [[Frameworks review]]
 * [[SAD|Software Architecture Document]]

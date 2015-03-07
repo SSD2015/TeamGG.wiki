@@ -55,7 +55,7 @@ When the application is started the first time there is no users created. We can
 
 To create a new user, run the following SQL command
 
-```sh
+```sql
 INSERT INTO user (username, type) VALUES ("b5610545757", 2);
 ```
 

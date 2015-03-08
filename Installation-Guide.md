@@ -60,3 +60,40 @@ INSERT INTO user (username, type) VALUES ("b5610545757", 2);
 ```
 
 You then can access the new account using your Kasetsart credentials for that username.
+
+### Running test
+
+To run the unit tests, execute `./activator test`.
+
+Some tests are skipped when a valid KU account is not configured. To run them, setup a valid KU account with `test.kuuser=...` and `test.kupassword=...` in `conf/application.conf`.
+
+## Client
+
+The clientside application is written using Ionic framework. However, it is not required to run it in some cases. It is located at [TeamGG-mobile](https://github.com/SSD2015/TeamGG-mobile).
+
+### Running as a web application
+
+You can run the client by putting the `www` folder onto a web server. Ionic provides a function to run a simple HTTP server by running `ionic serve`. A browse window will automatically open.
+
+### Running on phone
+
+To run the application on Android, Ionic is required. Type the following commands while a phone is connected in debug mode:
+
+```sh
+ionic platform add android
+ionic run
+```
+
+The first command is only required on the first time checking out the repository.
+
+To build an APK (provided that you have run `ionic platform add android`):
+
+```sh
+ionic build --release
+```
+
+if the build succeeded, a path to APK will be displayed.
+
+### Configuring server URL
+
+By default, the mobile application will connects to the server at a hardcoded endpoint at `https://gg.whs.in.th/api/`. You can change to your server by changing it in [`www/js/controllers.js` line 2](https://github.com/SSD2015/TeamGG-mobile/blob/master/www/js/controllers.js#L2).

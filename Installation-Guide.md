@@ -63,7 +63,7 @@ You then can access the new account using your Kasetsart credentials for that us
 
 ### Running test
 
-To run the unit tests, make sure that there is a database `exceedvote_test` which is accessible by user `root` without apssword. Execute `./activator test` to start testing.
+To run the unit tests, make sure that there is a database `exceedvote_test` which is accessible by user `root` without password. Also, `phantomjs` must be installed. Execute `./activator test` to start testing.
 
 Some tests are skipped when a valid KU account is not configured. To run them, setup a valid KU account with `test.kuuser=...` and `test.kupassword=...` in `conf/application.conf`.
 

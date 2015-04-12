@@ -2,7 +2,20 @@
 
 ## UC1: Make a vote
 
-Assuming voter has already identified themselves, they open the application and see a list of groups. They select a group to vote for. They see the group's project information and voting categories. They enter their scores into the voting form and system will show that the voting has been registered.
+* **Primary Actor**: Voter
+* **Stakeholders**:
+  - Organizer wish to have smooth voting process
+  - Instructor wish to encourage participation
+* **Precondition**: Voter has identified
+* **Postcondition**: Vote is saved in the system
+* **Main Scenario**:
+  1. Voter see a list of groups
+  2. Voter select a group
+  3. Voter see project description and voting categories
+  4. Voter enter their vote
+  5. System save the vote and indicate success
+* **Alternate flow**:
+  - When vote cannot be saved (eg. due to internet failure) system show failure message and remove vote.
 
 ## UC2: Edit a vote
 
@@ -64,7 +77,13 @@ Administrator indicates the intention to setup projects. System presents a list 
 
 ## UC4: View vote result
 
-Administrator indicates the intention to view voting result. System presents a list of projects and their voting score. Projects with highest voting score in each categories will be shown at the top.
+* **Primary Actor**: Organizer and Instructor ("Administrator")
+* **Stakeholders**:
+  - Voter wish to see the result quickly after voting time has ended
+* **Precondition**: Organizer has identified
+* **Main Scenario**:
+  1. Administrator view voting result
+  2. System present list of projects and their score in every categories.
 
 ## UC5: Close voting
 

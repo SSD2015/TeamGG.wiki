@@ -58,7 +58,7 @@ export SBT_OPTS="$SBT_OPTS -Dsbt.jse.engineType=Node"
 
 - You can config a reverse proxy (like nginx or varnish) to the application's port.
 
-### Adding user
+### Adding A User
 
 When the application is started the first time there is no users created. We can create new users from the administrative console but we need to create a user who can access it first.
 
@@ -67,10 +67,21 @@ To create a new user, run the following SQL command
 ```sql
 INSERT INTO user (username, type) VALUES ("b5610545757", 2);
 ```
-
 You then can access the new account using your Kasetsart credentials for that username.
 
-### Running test
+### Automatically Adding an Admin User
+
+(This code added in a branch.) ExceedVote can automatically add an administrative user to a fresh install. It only does this when:
+
+1. the `User` table of the database is empty.
+2. a username and password are set in `conf/application.conf` using the following key/values:
+```
+exceed.admin.username="admin"
+exceed.admin.password="changeThisPassword"
+```
+This will enable you to login to ExceedVote.  You should change the admin user's password, and also delete (or set to empty string) the password in `conf/application.conf`.
+
+### Running Tests
 
 To run the unit tests, make sure that there is a database `exceedvote_test` which is accessible by user `root` without password. Also, `phantomjs` must be installed. Execute `./activator test` to start testing.
 

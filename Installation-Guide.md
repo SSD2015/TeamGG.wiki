@@ -6,17 +6,26 @@ The server application requires MariaDB. JDK8 is recommended, but 7 also can be 
 ### Development Installation
 
 - Make sure that you have MariaDB and JDK installed.
-- Create a database for the application
+- Create a database for the application, and a database user able to modify schema and data:
 
 ```sh
 $ mysql -u root -p
 MariaDB [<none>]> CREATE DATABASE exceedvote;
+MariaDB [<none>]> CREATE USER 'exceedadmin'@'localhost' IDENTIFIED BY 'adminExceed';
+MariaDB [<none>]> GRANT ALL On exceedvote.* to  'exceedadmin'@'localhost';
+MariaDB [<none>]> flush privileges;
+MariaDB [<none>]> quit;
 ```
 
-- Configure database settings at `conf/application.conf`. Change `db.default.url="jdbc:mysql://localhost/exceedvote?user=root"` to be your database name, username and password. If a password is required, add `&password=...` after the username.
-- Run a development server by running `./activator run` in command line
-- Required dependencies are downloaded automatically. The first time this is run it will take around 10 minutes depending on your internet connection.
-- The development server will be available at `localhost:9000`. For the first time a database migration is required.
+- Configure database settings in the file `conf/application.conf`. Set the following:
+```
+db.default.url="jdbc:mysql://localhost/exceedvote"
+db.default.user="exceedadmin"
+db.default.password="adminExceed"
+```
+- Start a development server by entering `./activator run` on a command line.
+- Required dependencies are downloaded automatically. The first time this is run it will take around 10 minutes, depending on your Internet connection speed.
+- The development server will be available at `http://localhost:9000`. The first time you access this URL, a database migration (called an "evolution") is required. Click the "Apply this script now!" button to apply the evolution. When it finishes, the normal ExceedVote home page is displayed.
 
 ### Production installation
 

@@ -74,11 +74,12 @@ You then can access the new account using your Kasetsart credentials for that us
 (This code added in a branch.) ExceedVote can automatically add an administrative user to a fresh install. It only does this when:
 
 1. the `User` table of the database is empty.
-2. a username and password are set in `conf/application.conf` using the following key/values:
+2. a username and password are set in `conf/application.conf` using the following variables:
 ```
 exceed.admin.username="admin"
 exceed.admin.password="changeThisPassword"
 ```
+In the above, you can use any username and password you like; the username may contain only alphanumeric chars.
 This will enable you to login to ExceedVote.  Once logged in, you should change the admin user's password from within ExceedVote, and set the username/password in `conf/application.conf` to empty strings (to discourage hackers).
 
 ### Running Tests

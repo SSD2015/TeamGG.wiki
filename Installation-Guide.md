@@ -79,7 +79,7 @@ You then can access the new account using your Kasetsart credentials for that us
 exceed.admin.username="admin"
 exceed.admin.password="changeThisPassword"
 ```
-This will enable you to login to ExceedVote.  You should change the admin user's password, and also delete (or set to empty string) the password in `conf/application.conf`.
+This will enable you to login to ExceedVote.  Once logged in, you should change the admin user's password from within ExceedVote, and set the username/password in `conf/application.conf` to empty strings (to discourage hackers).
 
 ### Running Tests
 
